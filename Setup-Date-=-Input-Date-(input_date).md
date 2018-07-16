@@ -39,6 +39,17 @@ the "**Setup Date**" field at the Main tab of the LoanView/LoanScreen is being s
 >>>> ![](https://discourse-cdn-sjc2.com/standard11/uploads/nortridgesoftware/original/1X/0cafc25554b598b40e19a21465f77c72d77cef81.png)
 
 
+*** 
+
+@ Campaign Builder
+
+> ![](https://discourse-cdn-sjc2.com/standard11/uploads/nortridgesoftware/original/1X/efed0004d0f9dc707769fb44b769281c9f7d7037.png)
+
+>> ![](https://discourse-cdn-sjc2.com/standard11/uploads/nortridgesoftware/original/1X/3d5418438965183e897bc4bc4719ca6c66461412.png)
+
+>>> ![](https://discourse-cdn-sjc2.com/standard11/uploads/nortridgesoftware/original/1X/7070923a84e11fc862235b36e470af282b4d0f3f.png)
+
+
 ***
 
 
