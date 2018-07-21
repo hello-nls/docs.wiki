@@ -3,9 +3,9 @@
 * [Template](#how-to-do-this-)
 * [How to update a Collateral Insurance record?](#how-to-update-a-collateral-insurance-record)
 * [item2](#item2)
-* item3
-* item4
-* item5
+* [item3](#item3)
+* [item4](#item4)
+* [item5](#item5)
 
 *** 
 
