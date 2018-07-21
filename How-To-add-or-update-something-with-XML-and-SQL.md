@@ -1,4 +1,4 @@
-> ## TEMPLATE How to do THIS ? 
+> ## TEMPLATE: How to do THIS ? 
 >
 > ### XML 
 > ```xml
