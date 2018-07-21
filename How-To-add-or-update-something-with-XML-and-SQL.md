@@ -123,3 +123,22 @@ WHERE condition;
  ```
 
 ***
+
+> ## TEMPLATE: How to do THIS ? 
+>
+> ### XML 
+> ```xml
+> <? xml version="1.0" encoding="UTF-8"?>
+> <NLS>
+> 	. . . ? ? ?
+> </NLS> 
+> ```
+>
+> ### SQL 
+> ```sql
+> UPDATE tableName
+> SET column1 = value1, column2 = value2, ... ? ? ?
+> WHERE condition;
+> ```
+
+***
