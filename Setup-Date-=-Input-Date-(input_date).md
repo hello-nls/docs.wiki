@@ -1,5 +1,3 @@
-Just for future reference purposes…
-
 the "**Setup Date**" field at the Main tab of the LoanView/LoanScreen is being saved into the Database as **input_date** in the **loanacct** table. In most of the reports, it is already labeled as “**Setup Dat**e” but there are SOME reports which still refers to it as “**Input Date**”.  Same thing at the Campaign Builder. 
 
 
