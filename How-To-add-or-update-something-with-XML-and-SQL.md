@@ -44,7 +44,9 @@
 
  ### SQL 
  ```sql
-    ???
+      -- ???
+      -- update loan statuses table
+      -- update other related tables such as history, etc...
  ```
 
 
