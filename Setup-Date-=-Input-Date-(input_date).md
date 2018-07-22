@@ -49,6 +49,3 @@ The "**Setup Date**" field at the Main tab of the LoanView/LoanScreen is being s
 
 
 ***
-
-
-Hope it helps :)
