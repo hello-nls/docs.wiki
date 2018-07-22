@@ -19,6 +19,7 @@
 # How-To do the following with XML and/or SQL
 
 * [Template](#template-how-to-do-this-)
+* [How to add a Loan Status?](#how-to-add-a-loan-status)
 * [How to update a Collateral Insurance record?](#how-to-update-a-collateral-insurance-record)
 * [item2](#item2)
 * [item3](#item3)
