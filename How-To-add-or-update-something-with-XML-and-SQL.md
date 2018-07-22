@@ -15,6 +15,7 @@
 > WHERE condition;
 > ```
 
+
 # How-To do the following with XML and/or SQL
 
 * [Template](#template-how-to-do-this-)
@@ -24,7 +25,30 @@
 * [item4](#item4)
 * [item5](#item5)
 
+
 ***
+
+
+ ## How to add a Loan Status? 
+
+ ### XML 
+ ```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<NLS CommitBlock="1">
+<LOAN LoanNumber="1234" UpdateFlag="1">
+	<LOANSTATUSES Operation="ADD" LoanStatusCode="PAID OFF" EffectiveDate="06/09/2018"/>
+</LOAN>
+</NLS>
+ ```
+
+ ### SQL 
+ ```sql
+    ???
+ ```
+
+
+***
+
 
 ## How to update a Collateral Insurance record? 
 
